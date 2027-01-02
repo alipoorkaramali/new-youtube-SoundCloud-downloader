@@ -1,8 +1,8 @@
 {
   "channel": "bbcpersian",
   "limit": 1000,
-  "start_link": "https://t.me/bbcpersian/299263",
+  "start_link": "https://t.me/bbcpersian/299299",
   "scroll_direction": "up",
-  "total_posts": 36,
+  "total_posts": 10,
   "debug_mode": true
 }
